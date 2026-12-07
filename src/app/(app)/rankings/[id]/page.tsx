@@ -8,9 +8,23 @@ import {Ranking} from "@/payload-types.ts";
 import {getPayload} from "payload";
 import config from "@payload-config";
 import {headers} from "next/headers";
+import {Metadata} from "next";
 
 export const dynamic = "auto";
 export type CompleteRanking = Ranking & { matchesPlayed: number; winRate: number };
+
+export async function generateMetadata(props: { params: Promise<{ id: string }> }): Promise<Metadata> {
+    const id = (await props.params).id;
+    const seasons = await getSeasons();
+    const season = seasons.find((s) => s.id === id);
+    const title = season ? `Classement ${season.name}` : "Classement";
+
+    return {
+        title,
+        description: `${title} des joueurs de l'Air Ball Cup, le tournoi mensuel de beer pong à Paris.`,
+        alternates: {canonical: `/rankings/${id}`},
+    };
+}
 
 async function Page(props: { params: Promise<{ id: string }> }) {
     const id = (await props.params).id;
