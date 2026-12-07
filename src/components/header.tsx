@@ -54,6 +54,7 @@ const Header: FunctionComponent<{
         {href: slug + "#participate", title: "Comment participer", target: "_self", isNested: true},
         {href: slug + "#cost", title: "Tarifs et récompenses", target: "_self", isNested: true},
         {href: slug + "#champions", title: "Galerie des champions", target: "_self", isNested: true},
+        {href: slug + "#faq", title: "Questions fréquentes", target: "_self", isNested: true},
         {href: "https://www.instagram.com/airballcup", title: "Instagram", target: "_blank", isNested: false},
     ];
 
@@ -69,6 +70,7 @@ const Header: FunctionComponent<{
         "champions",
         "rules",
         "gallery",
+        "faq",
         "tournament-info",
     ];
     const inView = useInView(sectionsToObserve);

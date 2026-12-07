@@ -4,10 +4,12 @@ import {buttonVariants} from "@/components/ui/button-variants";
 import {ArrowRight} from "lucide-react";
 import {Avatar, AvatarFallback, AvatarImage} from "@/components/ui/avatar.tsx";
 import airballCupLogo from "@/assets/logo.svg";
+import {LIVE_URL} from "@/lib/site.ts";
 
 const links = (registrationLink: string) => [
     {title: "s'inscrire", href: registrationLink, target: undefined},
     {title: "instagram", href: "https://www.instagram.com/airballcup", target: "_blank"},
+    {title: "suivre le live", href: LIVE_URL, target: "_blank"},
     {title: "nous contacter", href: "mailto:feedesevents@gmail.com", target: undefined},
 ] as const;
 

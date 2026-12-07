@@ -18,6 +18,13 @@ import {getSeasons} from "@/services/rankings-queries.ts";
 import config from "@payload-config";
 import {getPayload} from "payload";
 import {headers} from "next/headers";
+import {Metadata} from "next";
+import Faq from "@/contents/sections/faq.tsx";
+import StructuredData from "@/components/structured-data.tsx";
+
+export const metadata: Metadata = {
+    alternates: {canonical: "/"},
+};
 
 export default async function Page() {
     const headersList = await headers();
@@ -33,6 +40,7 @@ export default async function Page() {
 
     return (
         <>
+            <StructuredData tournament={tournamentContent}/>
             <Header
                 signupUrl={tournamentContent.registrationLink}
                 availableRankings={availableRankings}
@@ -46,6 +54,7 @@ export default async function Page() {
                 <Cost/>
                 <Rules rules={rulesContent}/>
                 <Gallery gallery={gallery}/>
+                <Faq/>
                 <TournamentInfo tournamentInfo={tournamentContent}/>
                 <Footer registrationLink={tournamentContent.registrationLink}/>
             </PageShell>
