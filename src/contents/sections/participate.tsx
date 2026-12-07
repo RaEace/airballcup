@@ -9,7 +9,9 @@ import {Button} from "@/components/ui/button.tsx";
 import {CardDescription, CardFooter, CardTitle} from "@/components/ui/card.tsx";
 import {Tournament} from "@/payload-types.ts";
 
-const belushisAddress = "https://maps.app.goo.gl/Xq6KDifHZRUGahjH8";
+import {VENUE} from "@/lib/site.ts";
+
+const belushisAddress = VENUE.mapsUrl;
 
 const Participate: FunctionComponent<{tournamentInfo: Tournament}> = ({tournamentInfo}) => {
     return (
@@ -50,7 +52,7 @@ const Participate: FunctionComponent<{tournamentInfo: Tournament}> = ({tournamen
                             </CardTitle>
                             <CardDescription className={"h-3/4"}>
                                 <span className={"font-text text-subtitle-m text-gray-300"}>
-                                    Notre partenaire, le Belushi's Canal, t'ouvre ses portes au bord de l'eau. Atmosphère familiale, néons colorés, et 6 tables de BP privatisées rien que pour nous.
+                                    Notre partenaire, le Belushi's Canal, t'ouvre ses portes au bord de l'eau. Atmosphère familiale, néons colorés, et 8 tables de BP privatisées rien que pour nous. Rendez-vous au 159 rue de Crimée, Paris 19e (métro Crimée, ligne 7).
                                 </span>
                             </CardDescription>
                             <CardFooter className={"w-full flex items-center justify-center"}>

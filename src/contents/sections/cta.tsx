@@ -19,6 +19,9 @@ const CallToAction: FunctionComponent<{tournamentInfo: Tournament}> = ({tourname
                     <h1 className={"smooth font-display lg:text-display-l text-display-s font-bold"}>
                         TOURNOI MENSUEL DE BEERPONG A PARIS
                     </h1>
+                    <p className={"font-text text-text-m text-white/90 max-w-xl"}>
+                        Une activité originale à Paris pour un afterwork ou une sortie entre amis : chaque mois au Belushi's Canal (Paris 19e), équipes de 2, 8 tables, 15 € par personne.
+                    </p>
                 </div>
                 <div className={"flex flex-col sm:flex-row gap-4 items-start"}>
                     <Link href={tournamentInfo.registrationLink}>

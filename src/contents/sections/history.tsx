@@ -71,7 +71,7 @@ const History: FunctionComponent = () => {
             communauté de joueurs</b> qui deviennent petit à petit nos amis. Un vrai bonheur. <br/><br/>
 
             La Airball Cup, c'est une rencontre mensuelle qui se déroule au <b>bar Belushi's Canal</b>, le partenaire
-            qui nous accompagne depuis Septembre 2023. On a choisi ce lieu le long du canal Saint-Martin, avec ses néons colorés,
+            qui nous accompagne depuis Septembre 2023. On a choisi ce lieu au bord du bassin de la Villette, dans le 19e, avec ses néons colorés,
             son équipe internationale (adorable) et sa fréquentation de voyageurs. <br/><br/>
 
             Tout le monde est le bienvenu, c'est tout niveau. Allez, à très bientôt !

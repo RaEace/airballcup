@@ -5,14 +5,14 @@ import Link from "next/link";
 import {Avatar, AvatarFallback, AvatarImage} from "@/components/ui/avatar.tsx";
 import dayjs from "dayjs";
 import {Tournament} from "@/payload-types.ts";
+import {VENUE} from "@/lib/site.ts";
 
 const getTournamentMeta = ({date}: Tournament) => ({
     date: dayjs(date).valueOf(),
-    bar: "Belushi's Canal",
+    bar: VENUE.name,
     metros: [
-        {line: "1", type: "metro"},
-        {line: "9", type: "metro"},
-        {line: "E", type: "rer"},
+        {line: "7", type: "metro"},
+        {line: "5", type: "metro"},
     ],
 });
 
@@ -39,6 +39,7 @@ const TournamentInfo: FunctionComponent<{tournamentInfo: Tournament}> = ({tourna
                     <div className={"flex flex-col items-center text-center gap-4"}>
                         <h3 className={"text-subtitle-l uppercase font-display font-bold"}>Bar</h3>
                         <p className={"font-text text-text-m text-white/80"}>{info.bar}</p>
+                        <address className={"not-italic font-text text-sm text-white/60"}>{VENUE.streetAddress}, {VENUE.postalCode} {VENUE.locality}</address>
                     </div>
                     <div className={"flex flex-col items-center text-center gap-4"}>
                         <h3 className={"text-subtitle-l uppercase font-display font-bold"}>Métros</h3>
